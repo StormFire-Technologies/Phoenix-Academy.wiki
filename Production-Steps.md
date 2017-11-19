@@ -9,10 +9,10 @@
     + Then, get the credentials from the appropriate cluster:
         - `gcloud container clusters get-credentials <cluster name>`
     + Then, run the service on the cluster:
-        - `kubectl run <service-name> --image=gcr.io/<project-id>/<service-name>:<tag> --port <####>
+        - `kubectl run <service-name> --image=gcr.io/<project-id>/<service-name>:<tag> --port <####>`
     + Optionally, run the `kubectl get pods` command to make sure the service is running
 
 * Updating a current service:
     + Do the same first two steps as demonstrated above
     + Then do the following:
-        - `kubectl set image deployment/<service-name> <service-name>=gcr.io/<project-id>/<service-name>:<tag>
+        - `kubectl set image deployment/<service-name> <service-name>=gcr.io/<project-id>/<service-name>:<tag>`
