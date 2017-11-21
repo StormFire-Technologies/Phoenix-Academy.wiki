@@ -3,9 +3,9 @@
 * Pre-pipeline steps:
     + Inside the root of the service that you are working on do either:
         - `docker build -t gcr.io/<project-id>/<service-name>:<tag> .`
-        - `docker-compose build -t gcr.io/<project-name>/<service-group>:<tag> .`
+        - `docker-compose build .`
     + Next, push the build up to the container registry:
-        - `gcloud docker -- push gcr.io/<project-id>/<service-name(or group)>:<tag>`
+        - `gcloud docker -- push gcr.io/<project-id>/<service-name>:<tag>`
     + Then, get the credentials from the appropriate cluster:
         - `gcloud container clusters get-credentials <cluster name>`
     + Then, run the service on the cluster:
